@@ -1,0 +1,4 @@
+# Minimal requirements for GPU Demucs run (PyTorch installed separately with CUDA)
+demucs>=4.0.0
+soundfile>=0.12.1
+numpy>=1.24
